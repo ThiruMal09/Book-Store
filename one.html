@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Helios Event - About Us (Clone)</title>
+  <meta name="description" content="About Us - Helios Event (sample clone)">
+  <style>
+    :root{--accent:#f59e0b;--dark:#0f172a;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;color:var(--dark);line-height:1.55;background:#fff}
+    header{border-bottom:1px solid #eee;background:#fff;position:sticky;top:0;z-index:60}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700}
+    .brand .logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,#fde68a,#fb923c);display:inline-flex;align-items:center;justify-content:center;color:#fff}
+    nav ul{display:flex;gap:18px;list-style:none;padding:0;margin:0}
+    nav a{color:var(--dark);text-decoration:none;font-weight:600;font-size:14px}
+    .cta{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none}
+
+    .hero{padding:48px 0}
+    .hero-grid{display:grid;grid-template-columns:1fr 360px;gap:36px;align-items:start}
+    .hero h1{font-size:36px;margin:0 0 12px}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .card{background:#fff;border-radius:12px;padding:18px;border:1px solid #f1f5f9}
+
+    .values{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+    .value h4{margin:0 0 6px}
+    .clients{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+    .clients img{width:110px;height:48px;object-fit:contain;background:#fff;padding:6px;border-radius:6px;border:1px solid #eee}
+
+    section{padding:36px 0;border-bottom:1px solid #f3f4f6}
+    h2.section-title{font-size:24px;margin:0 0 12px}
+    .testimonials{display:grid;grid-template-columns:1fr 220px;gap:18px;align-items:start}
+    .test-card{background:linear-gradient(180deg,#fff,#f8fafc);padding:18px;border-radius:10px;border:1px solid #eef2ff}
+
+    footer{padding:26px 0;background:#04263a;color:#fff}
+    footer .container{display:flex;justify-content:space-between;align-items:center}
+
+    /* responsive */
+    @media (max-width:880px){.hero-grid{grid-template-columns:1fr;}.testimonials{grid-template-columns:1fr}.nav ul{display:none}.mobile-menu-btn{display:inline-block}}
+    .mobile-menu-btn{display:none;background:transparent;border:0;font-size:18px}
+    .mobile-nav{display:none;padding:16px;border-top:1px solid #eee}
+
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+
+    .contact-list{list-style:none;padding:0;margin:0}
+    .contact-list li{margin-bottom:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><div class="logo">H</div><div>Helios Event</div></div>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#careers">Careers</a></li>
+        </ul>
+      </nav>
+      <div style="display:flex;gap:12px;align-items:center">
+        <a class="cta" href="#contact">Contact Us</a>
+        <button class="mobile-menu-btn" aria-label="menu" onclick="toggleMobile()">☰</button>
+      </div>
+    </div>
+    <div id="mobileNav" class="mobile-nav container" style="display:none">
+      <a href="#">Home</a><br>
+      <a href="#about">About Us</a><br>
+      <a href="#services">Services</a><br>
+      <a href="#portfolio">Portfolio</a><br>
+      <a href="#careers">Careers</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="about">
+      <div class="hero-grid">
+        <div>
+          <h1>About Us</h1>
+          <p class="lead">To act as a reliable and experiential event organisation partner for our valued clients and help them put together successful events with the help of our experience, expertise and undying commitment to high service standards.</p>
+
+          <div class="card">
+            <h3>Our Story</h3>
+            <p>We started our journey in the event organisation space over two decades ago. During this time, we have organised delightful events for over 100+ brands across countries including Switzerland, Spain, India, France and Dubai. Proficient with cutting-edge experiential technology, our team helps clients deliver memorable experiences in both real and virtual worlds.</p>
+          </div>
+
+          <div style="margin-top:18px">
+            <h3>Our Values</h3>
+            <div class="values">
+              <div class="card value">
+                <h4>Commitment</h4>
+                <p>To never say never and do our best to deliver on our promises and our clients’ requirements.</p>
+              </div>
+              <div class="card value">
+                <h4>Solutions</h4>
+                <p>To provide turnkey solutions and help our clients navigate through the various aspects of organising successful events.</p>
+              </div>
+              <div class="card value">
+                <h4>Innovation</h4>
+                <p>To continuously innovate and help our clients put forth their brand message in new and ever-engaging ways.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h4>Quick Contact</h4>
+            <ul class="contact-list">
+              <li>Phone: +91 7401030000</li>
+              <li>Email: plan@heliosevent.net</li>
+              <li>Address: 28, Judge Jambulingam road, Mylapore, Chennai</li>
+            </ul>
+            <div style="margin-top:12px">
+              <a class="cta" href="#">Enquire now</a>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:16px">
+            <h4>Services in Chennai</h4>
+            <ul style="padding-left:16px;margin:0">
+              <li>Event Planner in Taramani</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Our Clients</h2>
+      <p class="lead">We have had the pleasure of working with some of the most sought-after brands on the planet.</p>
+      <div class="clients">
+        <img src="https://via.placeholder.com/160x60?text=Client+1" alt="client-1">
+        <img src="https://via.placeholder.com/160x60?text=Client+2" alt="client-2">
+        <img src="https://via.placeholder.com/160x60?text=Client+3" alt="client-3">
+        <img src="https://via.placeholder.com/160x60?text=Client+4" alt="client-4">
+        <img src="https://via.placeholder.com/160x60?text=Client+5" alt="client-5">
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Testimonials</h2>
+      <div class="testimonials">
+        <div>
+          <div class="test-card">
+            <p>“Helios helped us deliver an outstanding product launch in Chennai. From planning to execution they were extremely professional.”</p>
+            <p style="font-weight:700;margin-top:8px;">— Satisfied Client</p>
+          </div>
+        </div>
+        <aside>
+          <div class="card">
+            <h4>Follow us</h4>
+            <p style="margin:0">Facebook · Instagram · LinkedIn · Whatsapp</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h4>Get in touch</h4>
+          <p class="lead">Drop us a message and our team will get back to you.</p>
+          <form onsubmit="event.preventDefault();alert('Message sent (demo)')">
+            <div style="display:grid;gap:8px">
+              <input required placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid #e6eef6">
+              <input required placeholder="Email" type="email" style="padding:10px;border-radius:8px;border:1px solid #e6eef6">
+              <textarea required placeholder="Message" style="padding:10px;border-radius:8px;border:1px solid #e6eef6;min-height:100px"></textarea>
+              <button class="cta" type="submit">Send</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h4>Office</h4>
+          <p style="margin:0">28, Judge Jambulingam road, Mylapore, Chennai, Tamil Nadu.</p>
+        </div>
+
+        <div class="card">
+          <h4>Contact</h4>
+          <p style="margin:0">Phone: +91 7401030000<br>Email: plan@heliosevent.net</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© Copyright 2025 - Helios Event Productions</div>
+      <div>Follow: Facebook · Instagram · LinkedIn</div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobile(){
+      const m = document.getElementById('mobileNav');
+      m.style.display = m.style.display === 'none' ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>
